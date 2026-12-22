@@ -21,22 +21,25 @@ DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,generativelanguage
 
 
-# Antigravity 核心与自动更新域名（含 antigravity.google / unleash / updater 等）
+# Antigravity 核心、更新与全部 cloudcode 变体（含 sandbox / autopush）
 DOMAIN-KEYWORD,antigravity
-
-# Antigravity 个人版与企业版核心推理、代码服务 API
-DOMAIN,daily-cloudcode-pa.googleapis.com
-DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN-KEYWORD,cloudcode
 DOMAIN,aicode.googleapis.com
 DOMAIN,businessaicode.googleapis.com
 DOMAIN-SUFFIX,aiplatform.googleapis.com
 DOMAIN-SUFFIX,rep.googleapis.com
+DOMAIN,play.googleapis.com
 
-# Google 登录认证与基础资源
+# Gemini / AI Studio 补全
+DOMAIN-SUFFIX,aistudio.google.com
+
+# Google 登录认证与静态资源（确保与主接口同一出口 IP）
 DOMAIN,accounts.google.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,www.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,cloudresourcemanager.googleapis.com
-DOMAIN,lh3.googleusercontent.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,cloud.google
+
