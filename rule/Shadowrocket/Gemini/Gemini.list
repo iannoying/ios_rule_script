@@ -22,7 +22,7 @@ DOMAIN-KEYWORD,generativelanguage
 
 
 # Antigravity 核心与自动更新域名（含 antigravity.google / unleash / updater 等）
-DOMAIN-KEYWORD,antigravity,PROXY
+DOMAIN-KEYWORD,antigravity
 
 # Antigravity 个人版与企业版核心推理、代码服务 API
 DOMAIN,daily-cloudcode-pa.googleapis.com
